@@ -6,7 +6,7 @@ import { Contacto, NuevoContacto } from '../../models/contacto.model';
 
 @Injectable({ providedIn: 'root' })
 export class ContactoService {
-  private readonly apiUrl = 'http://localhost:8000/contactos/';
+  private readonly apiUrl = 'https://irinap34.pythonanywhere.com/contactos/';
 
   constructor(private http: HttpClient) {}
 

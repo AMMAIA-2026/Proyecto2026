@@ -35,7 +35,7 @@ export interface InscripcionesCampaniaResponse {
 
 export class InscripcionService {
 
-  private apiUrl = 'http://localhost:8000';
+  private apiUrl = 'https://irinap34.pythonanywhere.com';
 
   constructor(private http: HttpClient) {}
 

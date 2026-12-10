@@ -15,7 +15,7 @@ export class AuthService {
 
   isAuthenticated = signal<boolean>(this.checkToken());
 
-  private readonly apiUrl = 'http://localhost:8000';
+  private readonly apiUrl = 'https://irinap34.pythonanywhere.com';
   private readonly http = new HttpClient(inject(HttpBackend));
 
   constructor() {}

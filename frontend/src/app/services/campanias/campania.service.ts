@@ -22,7 +22,7 @@ export const CENTRO_SALUD_MAX_LENGTH = {
 })
 export class CampaniaService {
 
-  private apiUrl = 'http://localhost:8000/campanias/';
+  private apiUrl = 'https://irinap34.pythonanywhere.com/campanias/';
 
   constructor(private http: HttpClient) { }
 
@@ -48,7 +48,7 @@ export class CampaniaService {
 
   getCentrosSalud(): Observable<CentroSalud[]> {
     return this.http.get<CentroSalud[]>(
-      'http://localhost:8000/centros-salud/'
+      'https://irinap34.pythonanywhere.com/centros-salud/'
     );
   }
 
